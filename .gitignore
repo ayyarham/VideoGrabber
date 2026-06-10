@@ -1,0 +1,7 @@
+# ffmpeg binaries (downloaded by setup.bat, ~300 MB extracted)
+ffmpeg/
+ffmpeg.zip
+
+# Python
+__pycache__/
+*.pyc
